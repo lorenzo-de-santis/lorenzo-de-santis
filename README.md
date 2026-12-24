@@ -15,11 +15,8 @@
 
 ## 💡 What I'm Working On
 
-* 🧬 **[GRNBench](https://github.com/grnbench/grnbench-code)** — Co-developer
-  An open-source Python pipeline that takes raw single-cell RNA-seq counts through user-adjustable preprocessing and benchmarks gene regulatory network inference methods on the same cleaned data. [Read the preprint](https://doi.org/10.64898/2026.12.07.771939).
-
-* 🧬 **Graph & Sheaf Neural Networks for TP53 Mutation Analysis**
-  Cassification of TP53 mutations from single-cell RNA-seq data and prediction of drug response using advanced graph-based deep learning models
+* 🔬 **HistoGatedGNN — Research internship at Karolinska Institutet**
+  Developing an exploratory H&E-only approach to predict spatial immune and stromal gene expression scores in breast cancer. Comparing image tile baselines with spatial graph models, using RNA-derived UCell scores as training targets.
 
 * 🧪 **Digital Twin of Tumor (Adenocarcinoma) — Project Lead @ BSML**
   Leading the development of a computational digital twin to model tumor behavior and support personalized treatment strategies
@@ -44,6 +41,7 @@ Slurm · Git · GitHub
 
 | Project | Brief | Stack |
 | --- | --- | --- |
+| [GRNBench](https://github.com/grnbench/grnbench-code) | End-to-end scRNA-seq pipeline with user-adjustable preprocessing and held-out benchmarking of GRN inference methods on the same cleaned data; [bioRxiv preprint](https://doi.org/10.64898/2026.12.07.771939) | Python · Scanpy · scikit-learn · Streamlit · Slurm |
 | [3-SAT Optimization](https://github.com/lorenzo-de-santis/3sat-simulated-annealing) | Simulated Annealing solver for the 3-SAT problem with empirical analysis of phase transition in satisfiability | Python · NumPy · Optimization · Simulated Annealing |
 | [Airbnb Price Prediction](https://github.com/lorenzo-de-santis/Airbnb-Price-Prediction-with-ML-Feature-Engineering) | Machine learning pipeline for Airbnb price prediction using feature engineering and model interpretability techniques | KNIME · ML · SHAP · Feature Engineering |
 | [Credit Risk Prediction](https://github.com/lorenzo-de-santis/Credit-Risk-Prediction) | End-to-end machine learning pipeline for credit default prediction with data preprocessing, imputation, and model comparison | Python · Scikit-learn · XGBoost · Neural Networks |
