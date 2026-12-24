@@ -15,6 +15,9 @@
 
 ## 💡 What I'm Working On
 
+* 🧬 **[GRNBench](https://github.com/grnbench/grnbench-code)** — Co-developer
+  An open-source Python pipeline that takes raw single-cell RNA-seq counts through user-adjustable preprocessing and benchmarks gene regulatory network inference methods on the same cleaned data. [Read the preprint](https://doi.org/10.64898/2026.12.07.771939).
+
 * 🧬 **Graph & Sheaf Neural Networks for TP53 Mutation Analysis**
   Cassification of TP53 mutations from single-cell RNA-seq data and prediction of drug response using advanced graph-based deep learning models
 
@@ -48,6 +51,9 @@ Slurm · Git · GitHub
 | [TP53 GNN Transcriptomics](https://github.com/lorenzo-de-santis/tp53-gnn-transcriptomics) | Leakage-controlled GNN study of TP53 mutation classification from single-cell transcriptomics; manuscript in preparation and code available upon request | Python · PyTorch Geometric · GNNs · Bioinformatics |
 | [Hematopoietic Cell-Type Annotation](https://github.com/lorenzo-de-santis/hematopoietic-cell-type-annotation) | End-to-end scRNA-seq analysis of murine hematopoietic cells, combining biological interpretation, clustering, representation learning, and supervised cell-type annotation | Python · Scanpy · Scikit-learn · PyTorch · scRNA-seq |
 
+## 📄 Preprints
+
+* Bambini, G., **De Santis, L.**, Mascaro, L., Ragni, A., & Tangherloni, A. (2026). [*GRNBench: from raw counts to held-out evaluation of gene regulatory network inference in single-cell RNA-seq*](https://doi.org/10.64898/2026.12.07.771939). bioRxiv.
 
 ## 🤝 Connect with Me
 
