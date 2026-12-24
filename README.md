@@ -1,5 +1,9 @@
 # Hi, I'm Lorenzo 👋
 
+## 📄 Preprints
+
+* Bambini, G., **De Santis, L.**, Mascaro, L., Ragni, A., & Tangherloni, A. (2026). [*GRNBench: from raw counts to held-out evaluation of gene regulatory network inference in single-cell RNA-seq*](https://doi.org/10.64898/2026.12.07.771939). bioRxiv.
+
 ## 🚀 About Me
 
 * 🎓 **Education:**
@@ -9,14 +13,19 @@
 
 * 🧠 **Focus:** Machine Learning, AI in Healthcare, Statistical Modeling
 
+* 🔬 **Current role:** Research Intern, Daub Lab, Karolinska Institutet
+
 * 🌍 **Location:** Milan, Italy
 
 * 🎿 **Ski enthusiast** always up for a run (or a data challenge)
 
 ## 💡 What I'm Working On
 
-* 🔬 **HistoGatedGNN — Research internship at Karolinska Institutet**
-  Developing an exploratory H&E-only approach to predict spatial immune and stromal gene expression scores in breast cancer. Comparing image tile baselines with spatial graph models, using RNA-derived UCell scores as training targets.
+* 🔬 **Boundary-Aware GNN — Karolinska Institutet**
+  Designing a multimodal spatial-transcriptomics framework that combines Visium RNA and H&E image representations with boundary-aware graph message passing. Cell2location and RCTD are planned comparison methods; this track is at the research-design stage.
+
+* 🔬 **HistoGatedGNN — H&E-focused refinement**
+  Refining the boundary-aware graph idea for H&E-only inference of continuous spatial immune and stromal niche scores. RNA-derived UCell scores provide development targets, while the proposed model uses histology alone at inference; empirical validation is ongoing.
 
 * 🧪 **Digital Twin of Tumor (Adenocarcinoma) — Project Lead @ BSML**
   Leading the development of a computational digital twin to model tumor behavior and support personalized treatment strategies
@@ -25,16 +34,16 @@
 ## 🛠️ Tech Stack
 
 * **Languages & Query**
-Python · R · SQL · KNIME · Excel · ARIS 
+Python · R · SQL
 
-* **Machine Learning & Optimization**
-PyTorch (incl. PyTorch Geometric) · Scanpy · Scikit-learn · Optuna 
+* **Machine Learning & Graph Learning**
+PyTorch · PyTorch Geometric · scikit-learn · XGBoost · Optuna
 
-* **Data Analysis & Visualization**
-Pandas · NumPy · Matplotlib · Seaborn 
+* **Single-Cell & Data Analysis**
+Scanpy · Pandas · NumPy · SciPy · Matplotlib · SHAP
 
 * **Tools & Workflow**
-Slurm · Git · GitHub
+Slurm/HPC · Git · GitHub · JupyterLab
 
 
 ## 📂 Featured Projects
@@ -42,16 +51,12 @@ Slurm · Git · GitHub
 | Project | Brief | Stack |
 | --- | --- | --- |
 | [GRNBench](https://github.com/grnbench/grnbench-code) | End-to-end scRNA-seq pipeline with user-adjustable preprocessing and held-out benchmarking of GRN inference methods on the same cleaned data; [bioRxiv preprint](https://doi.org/10.64898/2026.12.07.771939) | Python · Scanpy · scikit-learn · Streamlit · Slurm |
-| [3-SAT Optimization](https://github.com/lorenzo-de-santis/3sat-simulated-annealing) | Simulated Annealing solver for the 3-SAT problem with empirical analysis of phase transition in satisfiability | Python · NumPy · Optimization · Simulated Annealing |
-| [Airbnb Price Prediction](https://github.com/lorenzo-de-santis/Airbnb-Price-Prediction-with-ML-Feature-Engineering) | Machine learning pipeline for Airbnb price prediction using feature engineering and model interpretability techniques | KNIME · ML · SHAP · Feature Engineering |
-| [Credit Risk Prediction](https://github.com/lorenzo-de-santis/Credit-Risk-Prediction) | End-to-end machine learning pipeline for credit default prediction with data preprocessing, imputation, and model comparison | Python · Scikit-learn · XGBoost · Neural Networks |
-| [Satellite Building Change Detection](https://github.com/lorenzo-de-santis/Deep-Learning-for-Satellite-Building-Change-Detection) | Deep learning pipeline for satellite building change detection on LEVIR-CD, comparing Simple CNN, U-Net, and Siamese Temporal Attention U-Net | Python · PyTorch · Computer Vision · Remote Sensing |
-| [TP53 GNN Transcriptomics](https://github.com/lorenzo-de-santis/tp53-gnn-transcriptomics) | Leakage-controlled GNN study of TP53 mutation classification from single-cell transcriptomics; manuscript in preparation and code available upon request | Python · PyTorch Geometric · GNNs · Bioinformatics |
 | [Hematopoietic Cell-Type Annotation](https://github.com/lorenzo-de-santis/hematopoietic-cell-type-annotation) | End-to-end scRNA-seq analysis of murine hematopoietic cells, combining biological interpretation, clustering, representation learning, and supervised cell-type annotation | Python · Scanpy · Scikit-learn · PyTorch · scRNA-seq |
-
-## 📄 Preprints
-
-* Bambini, G., **De Santis, L.**, Mascaro, L., Ragni, A., & Tangherloni, A. (2026). [*GRNBench: from raw counts to held-out evaluation of gene regulatory network inference in single-cell RNA-seq*](https://doi.org/10.64898/2026.12.07.771939). bioRxiv.
+| [TP53 Graph Learning Benchmark](https://github.com/lorenzo-de-santis/tp53-gnn-transcriptomics) | Public code and results for leakage-controlled TP53 classification across unseen cell lines; compares graph, sheaf and hypergraph models with XGBoost and tests whether graph structure adds signal | Python · PyTorch Geometric · XGBoost · Scanpy · Slurm |
+| [Satellite Building Change Detection](https://github.com/lorenzo-de-santis/Deep-Learning-for-Satellite-Building-Change-Detection) | Deep learning pipeline for satellite building change detection on LEVIR-CD, comparing Simple CNN, U-Net, and Siamese Temporal Attention U-Net | Python · PyTorch · Computer Vision · Remote Sensing |
+| [Credit Risk Prediction](https://github.com/lorenzo-de-santis/Credit-Risk-Prediction) | End-to-end machine learning pipeline for credit default prediction with data preprocessing, imputation, and model comparison | Python · Scikit-learn · XGBoost · Neural Networks |
+| [Airbnb Price Prediction](https://github.com/lorenzo-de-santis/Airbnb-Price-Prediction-with-ML-Feature-Engineering) | Machine learning pipeline for Airbnb price prediction using feature engineering and model interpretability techniques | KNIME · ML · SHAP · Feature Engineering |
+| [3-SAT Optimization](https://github.com/lorenzo-de-santis/3sat-simulated-annealing) | Simulated Annealing solver for the 3-SAT problem with empirical analysis of phase transition in satisfiability | Python · NumPy · Optimization · Simulated Annealing |
 
 ## 🤝 Connect with Me
 
